@@ -1,0 +1,3 @@
+- insert:
+    - id: composer-statusbar
+      name: '@local/dsh-composer-statusbar'

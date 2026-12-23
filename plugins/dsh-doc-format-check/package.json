@@ -1,0 +1,43 @@
+{
+  "name": "@local/dsh-doc-format-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 文档格式检查插件：生成 docx/pptx/xlsx 后校验格式规范，按规则结构化反馈「哪里不对、该怎么改」。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "engine/docfmt_check.py",
+    "engine/docfmt/*.py",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "docx",
+    "pptx",
+    "xlsx",
+    "format",
+    "lint",
+    "文档格式",
+    "格式检查"
+  ],
+  "license": "MIT"
+}

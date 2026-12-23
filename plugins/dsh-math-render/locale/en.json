@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Math rendering+",
+    "description": "Improves math in conversations: closed formulas are typeset immediately while a reply streams, and unfinished formulas show a quiet “Typesetting formula” placeholder instead of flashing errors. Every formula can be copied as TeX and enlarged, and long display formulas scroll horizontally or with arrow controls. This replaces only the assistant-message presentation; it adds no model requests and reads or uploads no session data. Disable the plugin to return to DSH's built-in renderer."
+  }
+}

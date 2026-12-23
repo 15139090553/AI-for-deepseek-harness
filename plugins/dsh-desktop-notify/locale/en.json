@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Desktop notifications",
+    "description": "Shows a Windows toast when a conversation turn finishes, when a tool call needs your authorization, or when the agent asks you a question. Toasts are owned by the DeepSeek Harness app identity, so they land in the notification center under that app and clicking one brings the window back. Tunable through this row's config; turn it off by disabling the plugin."
+  }
+}

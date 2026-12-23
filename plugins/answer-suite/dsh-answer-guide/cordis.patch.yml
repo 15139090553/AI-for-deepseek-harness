@@ -1,0 +1,3 @@
+- insert:
+    - id: local-answer-guide
+      name: '@local/dsh-answer-guide'

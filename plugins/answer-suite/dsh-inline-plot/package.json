@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-inline-plot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "函数、波形和离散谱就地绘成矢量图，可查看数据或保存 SVG。需启用公式增强。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

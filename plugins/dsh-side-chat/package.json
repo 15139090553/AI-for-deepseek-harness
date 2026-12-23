@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-side-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "选中正文，在独立的侧边聊天中引用和追问。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-gateway",
+        "@deepseek-ai/dsh-message-quotes",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  }
+}

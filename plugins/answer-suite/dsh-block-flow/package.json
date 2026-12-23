@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-block-flow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "将信号处理链、步骤与因果关系绘成可保存的流程图，窄屏自动纵排。需启用公式增强。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

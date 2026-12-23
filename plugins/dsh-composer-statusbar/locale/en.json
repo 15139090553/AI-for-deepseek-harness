@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer status bar",
+    "description": "Draws the context-usage track and the model / cache / cost line below the composer. Cost is priced per message at peak rates, with off-peak billing at half; hovering the line shows the peak / off-peak split and unit prices."
+  }
+}

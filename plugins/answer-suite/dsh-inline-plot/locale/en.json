@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Inline plots",
+    "description": "Render functions, waveforms and discrete spectra locally. Requires Math rendering+."
+  }
+}

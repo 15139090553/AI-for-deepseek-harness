@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-answer-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "短答直说，多步题分层推导。沿用题目符号，以公式、对照表和重点提示辅助理解。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

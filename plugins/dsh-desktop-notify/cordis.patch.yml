@@ -1,0 +1,7 @@
+# 桌面通知插件：把“回合结束 / 需要授权 / 需要你选择”发成 Windows 系统通知
+- insert:
+    - id: desktop-notify
+      name: '@local/dsh-desktop-notify'
+      config:
+        # 默认：DSH 窗口在前台时不打扰，切走后才弹（用户 2026-11-14 选定的行为）
+        skipWhenFocused: true

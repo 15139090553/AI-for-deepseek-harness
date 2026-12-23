@@ -1,0 +1,5 @@
+# 文档格式检查插件：在宿主侧注册 doc_format_check / doc_format_norms 两个工具
+- insert:
+    - id: doc-format-check
+      name: '@local/dsh-doc-format-check'
+      config: {}

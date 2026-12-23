@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Notification bell">
+  <defs>
+    <clipPath id="dsh-notify-bell">
+      <rect x="0" y="0" width="36" height="36"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#dsh-notify-bell)">
+    <path d="M18 5.6c-4.9 0-8.6 3.7-8.6 8.5v5.4l-2.5 3.6c-.6.8 0 1.9 1 1.9h20.2c1 0 1.6-1.1 1-1.9l-2.5-3.6v-5.4c0-4.8-3.7-8.5-8.6-8.5Z" fill="#4d6bfe"/>
+    <path d="M14.9 27.1a3.25 3.25 0 0 0 6.2 0" fill="none" stroke="#4d6bfe" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="26.4" cy="9.6" r="2.6" fill="#f2b13c"/>
+  </g>
+</svg>

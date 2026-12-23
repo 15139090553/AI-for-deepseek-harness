@@ -1,0 +1,3 @@
+- insert:
+    - id: local-block-flow
+      name: '@local/dsh-block-flow'
