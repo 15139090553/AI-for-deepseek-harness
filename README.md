@@ -1,6 +1,6 @@
 # AI for deepseek harness
 
-我为 DeepSeek Harness（DSH）编写的插件合集，共 8 个插件，覆盖公式排版、回答呈现、输入框状态栏、侧边聊天、Windows 桌面通知和 Office 文档格式检查。
+（以下为纯AI写作）我为 DeepSeek Harness（DSH）编写的插件合集，共 8 个插件，覆盖公式排版、回答呈现、输入框状态栏、侧边聊天、Windows 桌面通知和 Office 文档格式检查。
 
 ## 插件一览
 
